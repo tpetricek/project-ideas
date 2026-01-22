@@ -4,9 +4,9 @@ These are various project ideas that I'd love someone to work on! This is a less
 
 Some of the project ideas below are more suitable for undergraduate (Bc.) theses, some are more elaborate and may be a better fit for graduate (Mgr.) students or even PhD. Some are also possibly too wacky to be useful for any of these, but I like them anyway. If you are curious about any of those, get in touch and we can figure out how to adapt them.
 
-:mortar_board: This is a serious research topic  
+:mortar_board: This is a "serious" academic topic  
 :collision: This is a bit more experimental idea   
-:1234: This is more theoretical project   
+:1234: This is a more theoretical project   
 :iphone: This is more about human-computer interaction and design
 
 ## Document-oriented programming systems
@@ -95,4 +95,5 @@ When a data science script produces some unexpected result, it would be great if
 ### Fuzzing data frame functions with LLMs :mortar_board:
 
 Fuzzing is a technique where function is called with some suitable randomly generated input, created in a way that it tests whether the function works correctly. It would be interesting to use fuzzing to figure out what the behaviour of functions in the standard library is (and whether it matches a given type signature). We could try generating suitable inputs using LLMs, to get better coverage of typical scenarios.
+
 
